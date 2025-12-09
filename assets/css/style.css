@@ -1,0 +1,94 @@
+/* ---------------------------------- */
+/* Global Styling */
+/* ---------------------------------- */
+body {
+    font-family: 'Open Sans', sans-serif;
+    background-color: #f8f9fa;
+}
+
+/* Primary Color Palette (Health/Medical Theme) */
+:root {
+    --primary-color: #0d6efd; /* Blue */
+    --secondary-color: #0a4f9e; /* Darker Blue for emphasis */
+    --success-color: #28a745; /* Green */
+    --danger-color: #dc3545; /* Red */
+}
+
+/* ---------------------------------- */
+/* Top Bar Styling */
+/* ---------------------------------- */
+.top-bar {
+    background-color: var(--secondary-color);
+    font-size: 0.85rem;
+}
+.top-bar .emergency {
+    color: #ffc107; /* Bright yellow for urgency */
+    padding-left: 15px;
+}
+/* Responsive adjustment for top bar */
+@media (max-width: 767.98px) {
+    .top-bar .container {
+        padding-top: 5px;
+        padding-bottom: 5px;
+    }
+}
+
+/* ---------------------------------- */
+/* Navbar Styling */
+/* ---------------------------------- */
+.navbar {
+    border-bottom: 3px solid var(--primary-color);
+}
+
+.navbar-brand {
+    color: var(--secondary-color) !important;
+}
+
+.nav-link {
+    padding: 0.5rem 1rem !important;
+    transition: color 0.3s ease;
+}
+
+.nav-link:hover {
+    color: var(--primary-color) !important;
+}
+
+/* Active Link Style */
+.nav-link.active {
+    color: var(--primary-color) !important;
+    position: relative;
+}
+
+.nav-link.active::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 15%;
+    width: 70%;
+    height: 3px;
+    background-color: var(--primary-color);
+    border-radius: 2px;
+}
+
+/* ---------------------------------- */
+/* Buttons */
+/* ---------------------------------- */
+.btn-primary {
+    background-color: var(--primary-color);
+    border-color: var(--primary-color);
+    transition: background-color 0.3s ease;
+}
+
+.btn-primary:hover {
+    background-color: var(--secondary-color);
+    border-color: var(--secondary-color);
+}
+
+.btn-outline-dark {
+    border-color: #ccc;
+}
+
+.btn-outline-dark:hover {
+    background-color: #343a40;
+    color: white !important;
+}
